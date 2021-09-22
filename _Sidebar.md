@@ -1,8 +1,8 @@
 <ul>
-  <li>Home
+  <li><a href="https://github.com/ddeemerpurdue/GeneralTools/wiki">Home</a>
     <ul>
       <li>Contact</li>
-      <li><a href="https://github.com/ddeemerpurdue/GeneralTools/wiki">link text</a></li>
+      <li></li>
     </ul>
 </li>
 </ul>
