@@ -1,1 +1,2 @@
-Welcome to the GeneralTools wiki!
+# Welcome to the GeneralTools wiki!
+
